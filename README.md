@@ -1,1 +1,1 @@
-# GIS-Gesti-n_Redes_Electricas
+#Diplomatura en sistemas de información geográfica aplicados a la gestión de redes eléctricas. 
