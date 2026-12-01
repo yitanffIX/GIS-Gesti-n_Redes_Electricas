@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "trafo_b",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 21, "id": "TR-021", "potencia_nominal_kVA": 63, "demanda_pico_kva": 36.1, "fecha_inicio": "2005-09-07", "estado": "Totalmente funcional" }, "geometry": { "type": "Point", "coordinates": [ -63.0647815, -31.416104 ] } },
+{ "type": "Feature", "properties": { "fid": 22, "id": "TR-022", "potencia_nominal_kVA": 100, "demanda_pico_kva": 73.0, "fecha_inicio": "2006-10-10", "estado": "En desuso" }, "geometry": { "type": "Point", "coordinates": [ -63.0622575, -31.419854 ] } },
+{ "type": "Feature", "properties": { "fid": 23, "id": "TR-023", "potencia_nominal_kVA": 160, "demanda_pico_kva": 155.2, "fecha_inicio": "2007-11-13", "estado": "Totalmente funcional" }, "geometry": { "type": "Point", "coordinates": [ -63.0593385, -31.4133735 ] } },
+{ "type": "Feature", "properties": { "fid": 24, "id": "TR-024", "potencia_nominal_kVA": 250, "demanda_pico_kva": 160.2, "fecha_inicio": "2008-12-16", "estado": "Totalmente funcional" }, "geometry": { "type": "Point", "coordinates": [ -63.053605125000011, -31.413766 ] } },
+{ "type": "Feature", "properties": { "fid": 25, "id": "TR-025", "potencia_nominal_kVA": 315, "demanda_pico_kva": 132.3, "fecha_inicio": "2009-01-19", "estado": "Totalmente funcional" }, "geometry": { "type": "Point", "coordinates": [ -63.0488, -31.41682475 ] } }
+]
+}
